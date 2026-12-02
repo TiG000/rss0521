@@ -17,7 +17,7 @@
           "description": "昨天我过生日。中午全家人一起到西溪湿地慢生活街区的LANLAN吃饭。店里有位服务员问我是否在阿里A区上班，我才注意到他是A区5号楼LANLAN咖啡店的咖啡师，我常在那里喝咖啡。点餐后，他送了我两...",
           "link": "https://www.skyue.com/26113023.html",
           "publishedOn": "2026-11-30T15:14:00.000Z",
-          "wordCount": 474,
+          "wordCount": 539,
           "title": "昨天我过生日",
           "imageUrl": null
         },
@@ -27,7 +27,7 @@
           "description": "石头扫地机器人的乌龙故障家里的石头P20 Max集尘功能失效了，垃圾无法从尘盒收集到集尘袋。问题持续了一段时间，直到11月10日晚上找售后，售后建议返厂维修。返厂维修需要拆机、寄送、处理、再寄回...",
           "link": "https://www.skyue.com/26112323.html",
           "publishedOn": "2026-11-23T15:41:00.000Z",
-          "wordCount": 511,
+          "wordCount": 509,
           "title": "两次售后，几番折腾",
           "imageUrl": null
         },
@@ -37,7 +37,7 @@
           "description": "今天去了良渚文化村。上午去永旺梦乐城参加由孩子王举办的宝宝爬爬赛，草莓爬了第四名，较第三名落后2秒，表现已经不错了。这是草莓第一次参加游戏比赛。中午在永旺的绿茶餐厅吃饭，给岳父补过生日。",
           "link": "https://www.skyue.com/26111523.html",
           "publishedOn": "2026-11-15T15:46:00.000Z",
-          "wordCount": 539,
+          "wordCount": 534,
           "title": "玉鸟集遛娃",
           "imageUrl": null
         },
@@ -47,7 +47,7 @@
           "description": "生活片段草莓的咳嗽好了，我们也安心了，之前取消的疫苗接种，重新安排在了下周五。-这周开始降温了，入冬的细节在家洗漱要等热水出来公司洗手间水龙头提供热水了穿橡胶拖鞋必须先穿袜子睡觉时手放在被子里面...",
           "link": "https://www.skyue.com/26110822.html",
           "publishedOn": "2026-11-08T14:46:00.000Z",
-          "wordCount": 531,
+          "wordCount": 538,
           "title": "2026年第45周",
           "imageUrl": null
         },
@@ -57,7 +57,7 @@
           "description": "这周Feedglot发布了重要更新：macOS版支持本地Agent调用。本地Agent包括Codex、Claude、DeepSeek Harness、Qoder、WorkBuddy、豆包工作等等...",
           "link": "https://www.skyue.com/26110522.html",
           "publishedOn": "2026-11-05T14:27:00.000Z",
-          "wordCount": 479,
+          "wordCount": 483,
           "title": "Feedglot支持Agent调用了",
           "imageUrl": null
         }
@@ -84,7 +84,7 @@
           "description": "最近我把自己的博客完成了服务器迁移，在上周正式从 Windows 服务器搬迁到了 Linux 服务器。这台服务器配置为 2 核 CPU、40G 硬盘以及 2G 运行内存，Debian 12 操作系统，环境上只装了宝塔面板 12 版本，搭配 Nginx1.30.6，专门用来存放网站的 HTML 静态文件。\n\r\n\r\n按照我的估算，这套配置应对每日 30 万 PV 的访问是完全绰绰有余的，再加上我的站点本身就是纯静态网站，本身抗压能力就更强，短时间之内基本不用担忧流量带来的性能压力。\n\r\n\r\n最开始我的计划，是把整个博客程序从 Z-Blog 迁移到 Hugo，前期绝大部分迁移工作其实都已经做完了。Hugo 生成出来的站点页面效果看着很不错，但有一个很大的短板：它没有可视化的网站后台，不像原来的 Z-Blog，自带集成后台，写文章、管理旧博文、发布内容都能在后台直接操作。习惯了后台操作之后，改用 Hugo 这种模式，没有便捷的管理入口，用起来处处别扭，实在适应不来。\n\r\n\r\n我对于Hugo的编辑和管理界面感觉不太习惯，打算还是用原来的ZBlog进行文章管理，本地Windows11搭建了一个IIS，让AI装上SSL证书，用SwitchHosts切换域名到本地，在本地域名下新建和管理文章，然后让AI编写了一个WinSCP的同步命令，同步本地html到服务器上。\n\r\n\r\n权衡过后，我放弃直接完整迁移到 Hugo，换成一套更加平滑过渡的折中方案，依旧沿用 Z-Blog 原有的内容生成逻辑，整套工作流程是这样的：\n\r\n\r\n在我自己日常使用的 Windows11 本机电脑上，开启系统自带的 IIS 组件，本地搭建一套完整的博客站点，让AI装上SSL证书，再借助 SwitchHosts 工具，把我的博客域名做本地映射，访问域名就会指向本机搭建的网站，在本地域名下新建和管理文章，之后所有写稿、编辑…",
           "link": "https://www.williamlong.info/archives/7569.html",
           "publishedOn": "2026-11-10T15:22:43.000Z",
-          "wordCount": 193,
+          "wordCount": 192,
           "title": "折腾博客：Z-Blog静态化改造，从Windows换到Linux",
           "imageUrl": null
         }
