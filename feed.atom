@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-04T11:44:36.648Z</id>
+    <id>urn:2026-12-05T04:49:51.216Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-04T11:44:36.648Z</updated>
+    <updated>2026-12-05T04:49:51.216Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -11,6 +11,9 @@
         <link href="https://www.williamlong.info/archives/7572.html"/>
         <updated>2026-12-01T11:12:51.000Z</updated>
         <summary type="html"><![CDATA[强烈推荐深圳的网友建议赶快去一下深圳前海博物馆，门票免费，里面的好货真是太多了，展品比整个福田区全部博物馆的展品还多，文物的质量非常高，大多都是从中国国家博物馆借来的文物，不少是重量级的镇馆之宝。
+
+
+
 
 
 前海博物馆目前开放了三个展厅，分别是简明中国古代通史陈列（L2）、瓷器展（L5）、玉器展（B2）三大展。
@@ -222,16 +225,6 @@ APEC峰会结束之后，深圳的大街终于恢复了平静，那些穿着红�
         <link href="https://www.skyue.com/26110822.html"/>
         <updated>2026-11-08T14:46:00.000Z</updated>
         <summary type="html"><![CDATA[生活片段草莓的咳嗽好了，我们也安心了，之前取消的疫苗接种，重新安排在了下周五。-这周开始降温了，入冬的细节在家洗漱要等热水出来公司洗手间水龙头提供热水了穿橡胶拖鞋必须先穿袜子睡觉时手放在被子里面...]]></summary>
-        <author>
-            <name>拾月</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Feedglot支持Agent调用了]]></title>
-        <id>https://www.skyue.com/26110522.html</id>
-        <link href="https://www.skyue.com/26110522.html"/>
-        <updated>2026-11-05T14:27:00.000Z</updated>
-        <summary type="html"><![CDATA[这周Feedglot发布了重要更新：macOS版支持本地Agent调用。本地Agent包括Codex、Claude、DeepSeek Harness、Qoder、WorkBuddy、豆包工作等等...]]></summary>
         <author>
             <name>拾月</name>
         </author>
