@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-05T04:49:51.216Z</id>
+    <id>urn:2026-12-06T04:25:04.738Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T04:49:51.216Z</updated>
+    <updated>2026-12-06T04:25:04.739Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[2026年11月拾遗]]></title>
+        <id>https://www.skyue.com/26120523.html</id>
+        <link href="https://www.skyue.com/26120523.html"/>
+        <updated>2026-12-05T15:03:00.000Z</updated>
+        <summary type="html"><![CDATA[记录周期：11.9 - 11.30日记11.9服饰类视频（含直播）广告的优势是能看到真实的上身效果，这是淘宝服饰在面对抖音电商节节败退的原因之一。刷红果短剧时，发现很多AI类的服饰视频广告，一看...]]></summary>
+        <author>
+            <name>拾月</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[深圳前海博物馆游记]]></title>
         <id>https://www.williamlong.info/archives/7572.html</id>
