@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-06T04:25:04.738Z</id>
+    <id>urn:2026-12-07T04:46:21.817Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T04:25:04.739Z</updated>
+    <updated>2026-12-07T04:46:21.817Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[秋天]]></title>
+        <id>https://www.skyue.com/26120623.html</id>
+        <link href="https://www.skyue.com/26120623.html"/>
+        <updated>2026-12-06T15:15:00.000Z</updated>
+        <summary type="html"><![CDATA[本周末杭州气温高达30度，大晴天。下周气温将骤降至10度左右，且连绵阴雨。这是近期最后一个晴朗暖和的周末。昨天天空蓝的通透，云儿层次丰富，有丝状的卷云与碎积云交织在一起，也有厚重的云朵如棉花一般...]]></summary>
+        <author>
+            <name>拾月</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026年11月拾遗]]></title>
         <id>https://www.skyue.com/26120523.html</id>
