@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-07T04:46:21.817Z</id>
+    <id>urn:2026-12-08T08:44:31.611Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-07T04:46:21.817Z</updated>
+    <updated>2026-12-08T08:44:31.611Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -237,16 +237,6 @@ APEC峰会结束之后，深圳的大街终于恢复了平静，那些穿着红�
 在我自己日常使用的 Windows11 本机电脑上，开启系统自带的 IIS 组件，本地搭建一套完整的博客站点，让AI装上SSL证书，再借助 SwitchHosts 工具，把我的博客域名做本地映射，访问域名就会指向本机搭建的网站，在本地域名下新建和管理文章，之后所有写稿、编辑…]]></summary>
         <author>
             <name>williamlong.info@gmail.com (williamlong)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026年第45周]]></title>
-        <id>https://www.skyue.com/26110822.html</id>
-        <link href="https://www.skyue.com/26110822.html"/>
-        <updated>2026-11-08T14:46:00.000Z</updated>
-        <summary type="html"><![CDATA[生活片段草莓的咳嗽好了，我们也安心了，之前取消的疫苗接种，重新安排在了下周五。-这周开始降温了，入冬的细节在家洗漱要等热水出来公司洗手间水龙头提供热水了穿橡胶拖鞋必须先穿袜子睡觉时手放在被子里面...]]></summary>
-        <author>
-            <name>拾月</name>
         </author>
     </entry>
 </feed>
