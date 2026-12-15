@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-14T11:07:36.109Z</id>
+    <id>urn:2026-12-15T17:09:53.170Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T11:07:36.109Z</updated>
+    <updated>2026-12-15T17:09:53.170Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -232,16 +232,6 @@ APEC峰会结束之后，深圳的大街终于恢复了平静，那些穿着红�
 原来的 CentOS 被红帽收购了之后，整个 CentOS 7全系列已经在2024年停…]]></summary>
         <author>
             <name>williamlong.info@gmail.com (williamlong)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[玉鸟集遛娃]]></title>
-        <id>https://www.skyue.com/26111523.html</id>
-        <link href="https://www.skyue.com/26111523.html"/>
-        <updated>2026-11-15T15:46:00.000Z</updated>
-        <summary type="html"><![CDATA[今天去了良渚文化村。上午去永旺梦乐城参加由孩子王举办的宝宝爬爬赛，草莓爬了第四名，较第三名落后2秒，表现已经不错了。这是草莓第一次参加游戏比赛。中午在永旺的绿茶餐厅吃饭，给岳父补过生日。]]></summary>
-        <author>
-            <name>拾月</name>
         </author>
     </entry>
 </feed>
