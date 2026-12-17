@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-16T10:22:21.685Z</id>
+    <id>urn:2026-12-17T03:37:15.027Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T10:22:21.685Z</updated>
+    <updated>2026-12-17T03:37:15.027Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[让AI写代码，有时候还得拦着它]]></title>
+        <id>https://www.skyue.com/26121623.html</id>
+        <link href="https://www.skyue.com/26121623.html"/>
+        <updated>2026-12-16T15:35:00.000Z</updated>
+        <summary type="html"><![CDATA[昨晚发现Feedglot的iCloud同步出现错误，今天继续修复这个问题。刚刚Codex针对我提供的诊断日志进行分析，发现「Mac处理云端收藏数据时无法写入本地文件，导致同步流程中断」。Code...]]></summary>
+        <author>
+            <name>拾月</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[中国2026年社会热点大事记]]></title>
         <id>https://www.williamlong.info/archives/7573.html</id>
