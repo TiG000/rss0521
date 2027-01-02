@@ -17,7 +17,7 @@
           "description": "昨天下雪了。起初是雨夹雪，后来雨停了，雪却越下越大。不能辜负了雪景，我和南瓜临时起意，带着草莓去吾庐有闲围炉煮茶。吾庐有闲在西溪湿地访溪路邬家湾街，在古建二期停车场停好车，继续沿邬家湾街步行20...",
           "link": "https://www.skyue.com/26122023.html",
           "publishedOn": "2026-12-20T15:39:00.000Z",
-          "wordCount": 478,
+          "wordCount": 464,
           "title": "下雪了，围炉煮茶去",
           "imageUrl": null
         },
@@ -37,7 +37,7 @@
           "description": "本周末杭州气温高达30度，大晴天。下周气温将骤降至10度左右，且连绵阴雨。这是近期最后一个晴朗暖和的周末。昨天天空蓝的通透，云儿层次丰富，有丝状的卷云与碎积云交织在一起，也有厚重的云朵如棉花一般...",
           "link": "https://www.skyue.com/26120623.html",
           "publishedOn": "2026-12-06T15:15:00.000Z",
-          "wordCount": 511,
+          "wordCount": 516,
           "title": "秋天",
           "imageUrl": null
         },
@@ -47,7 +47,7 @@
           "description": "记录周期：11.9 - 11.30日记11.9服饰类视频（含直播）广告的优势是能看到真实的上身效果，这是淘宝服饰在面对抖音电商节节败退的原因之一。刷红果短剧时，发现很多AI类的服饰视频广告，一看...",
           "link": "https://www.skyue.com/26120523.html",
           "publishedOn": "2026-12-05T15:03:00.000Z",
-          "wordCount": 552,
+          "wordCount": 561,
           "title": "2026年11月拾遗",
           "imageUrl": null
         }
@@ -59,12 +59,22 @@
       "siteUrl": "https://www.williamlong.info/",
       "articles": [
         {
+          "id": "https://www.williamlong.info/archives/7576.html",
+          "author": "williamlong.info@gmail.com (williamlong)",
+          "description": "2026年，上证指数全年累计下跌9.02%，终结年线两连阳，创2022年以来最大年度跌幅，最终报收3610.97点；深证成指全年下跌22.38%，创业板指全年下跌30.47%，其中创业板指为近15年来最大跌幅。北证50、科创综指年线分别下跌46.04%和12.72%。沪深300指数累计下跌13.91%。\n\r\n\r\n2026年，香港恒生指数全年累计下跌11.15%，为三年来首次年线下跌，但跌幅小于深成指22.38%的年内跌幅。恒生科技指数表现低迷，全年累计下跌36.03%，为自2020年设立以来的最差年度表现。恒生国企指数全年下跌13.02%，显示出港股整体市场的明显回调。\n\r\n\r\n2026年，美国标普500指数累计上涨6.14%，纳斯达克指数累计上涨5.38%，道琼斯工业平均指数上涨3.03%。由小盘股构成的罗素2000指数全年累计涨幅为5.6%，连续第六年跑输标普500指数。美股七大权重科技股（苹果、微软、谷歌、亚马逊、英伟达、特斯拉和Meta）2026年平均下跌1.3%。\n\r\n\r\n2026年，现货黄金全年下跌约17%，是2013年以来最大的年度跌幅，终结了此前的三年连涨。\n\r\n\r\n2026年，离岸人民币汇率从年初的6.98附近升至6.67，全年升值约4.39%。\n\r\n\r\n2026年，加密货币总市值从大约2.98万亿美元下滑至1.79万亿美元，缩水约40%。其中，比特币价格为49323美元，年内跌幅43.64%。",
+          "link": "https://www.williamlong.info/archives/7576.html",
+          "publishedOn": "2027-01-01T10:26:10.000Z",
+          "wordCount": 84,
+          "title": "2026年财经年度总结",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.williamlong.info/archives/7575.html",
           "author": "williamlong.info@gmail.com (williamlong)",
           "description": "距去年总结的《月光博客2025年推荐阅读文章》已经有一年多的时间了，现在，旧的一年已经过去，新的一年已经到来，为了让大家不错过任何一篇好文章，我这里推荐一些全年度我觉得写的比较精彩、比较有意义的文章给大家。\n\r\n\r\n今年我不再手动选择文章了，我让AI来读取今年所有文章，然后根据文章内容进行推荐，并给出推荐理由，推荐文章的列表如下。\n\r\n\r\n折腾博客：Z-Blog静态化改造，从Windows换到Linux\n\r\n\r\n记录博客从 Windows 迁到 2 核 2G Debian 服务器的实际做法：因不习惯 Hugo 缺少可视化后台，最终保留 Z-Blog 的内容生成逻辑，改为在本地 Windows 11 搭建 IIS、用 SwitchHosts 将域名指向本机写稿，生成静态 HTML 后经 WinSCP 增量同步到线上 Linux；期间让 AI 开发了清除 HTML 中残留 ASP 代码片段的插件并提供下载，同时设置同步过滤规则排除 asp、mdb 等文件，最终线上无需 ASP/PHP 与数据库。完整交代折中方案的每一步（本地 IIS+SwitchHosts、WinSCP 增量过滤、自研清 ASP 残留插件并提供下载），取舍理由清楚。\n\r\n\r\n个人站长服务器迁移实战：从 Windows 转到 Linux，AI 帮我全搞定\n\r\n\r\n作者面临阿里云 Windows Server 续费，决定迁往低配 Linux，并以美国小服务器 CPU 长期跑满 100% 的排查经历作为决策依据：通过本地 AI + SSH MCP 授权排查，定位到服务商预装的 cxAgent 每分钟执行低效的 rpm -qa | grep dmidecode 顶满单核 CPU，停用后即恢复正常；随后比较 Windows 与 Linux 在资源占用、成本和 AI 运维成熟度上的差异，并交代 Z-Blog 转 Hugo …",
           "link": "https://www.williamlong.info/archives/7575.html",
           "publishedOn": "2026-12-30T05:02:35.000Z",
-          "wordCount": 300,
+          "wordCount": 302,
           "title": "月光博客2026年推荐阅读文章",
           "imageUrl": null
         },
